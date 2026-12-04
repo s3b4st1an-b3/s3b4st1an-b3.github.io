@@ -1,0 +1,32 @@
+1:"/_next/static/chunks/1v4_ndhekvq6-.js"
+2:"/_next/static/chunks/3_yhx1-y8f6jd.js"
+3:"/_next/static/chunks/365ff5yxi7eoj.js"
+4:"LoadingBoundaryProvider"
+5:I[39756,["$1","$2","$3"],"$4"]
+6:"$Sreact.fragment"
+7:I[72152,["$1","$2","$3"],"Shell"]
+8:I[39756,["$1","$2","$3"],"default"]
+9:I[37457,["$1","$2","$3"],"default"]
+a:I[22016,["$1","$2","$3"],""]
+e:"/_next/static/chunks/36ktqeu7el7ad.js"
+f:I[10918,["$1","$2","$3","$e"],"ArcadeEntry"]
+10:I[97367,["$1","$2","$3"],"OutletBoundary"]
+11:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$1","$2","$3"],"$13"]
+16:"MetadataBoundary"
+17:I[97367,["$1","$2","$3"],"$16"]
+19:I[68027,["$1","$2","$3"],"default",1]
+:HL["/_next/static/chunks/03xtf9s7xl0lj.css","style"]
+:HC["/",""]
+:HL["/_next/static/chunks/2g25-ku8k7l-9.css","style"]
+:HL["/_next/static/chunks/1a-mzbpsht9zy.css","style"]
+c:X
+d:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$6","c",{"children":[["$","main",null,{"children":["$","$Lf",null,{"qr":true,"android":true}]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2g25-ku8k7l-9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/36ktqeu7el7ad.js","async":true,"nonce":"$undefined"}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":false,"v":null}}]]
+b:[["children",{"s":"play","h":512,"d":{"r":["$","$6","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qd"}]]
+0:{"P":null,"c":["","play",""],"q":"","i":false,"t":{"t":{"s":"","h":532,"d":{"r":["$","$L5",null,{"loading":[["$","div","l",{"className":"_5MrrnG_loader","role":"status","children":[["$","span",null,{"className":"_5MrrnG_portal","aria-hidden":"true","children":["$","span",null,{}]}],["$","span",null,{"children":"Cargando…"}]]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1a-mzbpsht9zy.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],null],"children":["$","$6","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/03xtf9s7xl0lj.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1v4_ndhekvq6-.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3_yhx1-y8f6jd.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/365ff5yxi7eoj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es-CO","children":["$","body",null,{"children":["$","$L7",null,{"hasVideo":false,"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"wrap inner-page","children":[["$","p",null,{"className":"eyebrow","children":"Error 404"}],["$","h1",null,{"children":"Fuera del mapa."}],["$","p",null,{"children":"La página que buscas no está en este universo."}],["$","$La",null,{"className":"button primary","href":"/","children":"Volver a NEXUS"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$6","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/03xtf9s7xl0lj.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wwnaxgpGSxx6eX63wJUxU"}
+c:C
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1a:I[27201,["$1","$2","$3"],"IconMark"]
+12:null
+18:[["$","title","0",{"children":"Ghost Survivor · Ascension | NEXUS"}],["$","meta","1",{"name":"description","content":"Descubre videojuegos y películas digitales en NEXUS, una experiencia de compra de demostración."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"NEXUS — Beyond Gaming"}],["$","meta","4",{"property":"og:description","content":"Videojuegos y películas digitales. Tienda de demostración."}],["$","meta","5",{"property":"og:site_name","content":"NEXUS"}],["$","meta","6",{"property":"og:locale","content":"es_CO"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"NEXUS — Beyond Gaming"}],["$","meta","10",{"name":"twitter:description","content":"Videojuegos y películas digitales. Tienda de demostración."}],["$","link","11",{"rel":"icon","href":"/nexus.svg"}],["$","$L1a","12",{}]]

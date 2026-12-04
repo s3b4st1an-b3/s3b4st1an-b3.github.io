@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/ghost-survivor/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Survive the darkness. Become the nightmare.">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="NEXUS: Ghost Survivor — Ascension">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>NEXUS: Ghost Survivor — Ascension</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body { margin: 0; background: #100d18; color: #f2dfff; font: 600 15px system-ui; }
+    #nexus-loading { position: fixed; inset: 0; z-index: 10; display: grid;
+      place-content: center; justify-items: center; gap: .8rem; pointer-events: none;
+      background: #100d18; animation: reveal 0s .25s both; }
+    .portal { width: 84px; height: 84px; display: grid; place-items: center; position: relative; }
+    .portal::before { content: ""; position: absolute; inset: 0; border-radius: 50%;
+      border: 2px solid #583778; border-top-color: #ecbaff; border-right-color: #ab63ff;
+      box-shadow: 0 0 20px #a344fa60, inset 0 0 18px #9d49e83d;
+      animation: spin 1.2s linear infinite; }
+    .portal > span { width: 64px; height: 64px; image-rendering: pixelated;
+      background: url("assets/assets/images/gengar.webp") 0 0 / 300% 300%;
+      animation: float 1.5s ease-in-out infinite alternate; }
+    @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes float { to { transform: translateY(-5px); } }
+    @media (prefers-reduced-motion: reduce) { .portal::before, .portal > span { animation: none; } }
+  </style>
+</head>
+<body>
+  <div id="nexus-loading" role="status">
+    <span class="portal" aria-hidden="true"><span></span></span>
+    <span>Cargando Ghost Survivor…</span>
+  </div>
+  <!--
+    You can customize the "flutter_bootstrap.18217c6af9a01fd5.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="nexus-audio.18217c6af9a01fd5.js" defer></script>
+  <script src="flutter_bootstrap.18217c6af9a01fd5.js" defer></script>
+</body>
+</html>

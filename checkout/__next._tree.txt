@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/03xtf9s7xl0lj.css","style"]
+:HC["/",""]
+:HL["/_next/static/chunks/1a-mzbpsht9zy.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"section","t":"d","k":"checkout","s":["play","producto"]},"h":65632,"c":"$Q2"}]]
+0:{"b":"wwnaxgpGSxx6eX63wJUxU","t":{"t":{"s":"","h":131156,"c":"$Q1"}}}
